@@ -4,6 +4,11 @@ Business Intelligence \& Data Visualization, Joseph Valeski, Semester: Fall 2026
 ## Skills
 - Git
 - R
+- Data Mining
+- Web Scraping
+- API Usage
+- Data Cleaning
+- Visualization / Dashboard Building
 
 
 
